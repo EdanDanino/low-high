@@ -1,4 +1,4 @@
-import { Card } from "../types/game.types";
+import { Card } from "@/types/gameType";
 import { CARD_VALUES, SUITS } from "../constants";
 
 export const createDeck = (): Card[] => {

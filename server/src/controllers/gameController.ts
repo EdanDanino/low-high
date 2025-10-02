@@ -1,3 +1,4 @@
+import { Socket } from "socket.io";
 import { roomService } from "../services/roomService";
 import {
   JoinRoomData,

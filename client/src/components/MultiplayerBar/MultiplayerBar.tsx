@@ -1,12 +1,12 @@
+import { Player } from "@/types/gameType";
 import React from "react";
-import { Player } from "../types/game.types";
 
 interface MultiplayerBarProps {
   players: Player[];
   currentPlayerIndex: number;
 }
 
-const MultiplayerBar: React.FC<MultiplayerBarProps> = ({
+export const MultiplayerBar: React.FC<MultiplayerBarProps> = ({
   players,
   currentPlayerIndex,
 }) => {
@@ -60,5 +60,3 @@ const MultiplayerBar: React.FC<MultiplayerBarProps> = ({
     </div>
   );
 };
-
-export default MultiplayerBar;

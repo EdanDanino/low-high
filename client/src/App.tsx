@@ -14,24 +14,20 @@ import {
 } from "./constants";
 
 // Components
-import PlayingCard from "./components/PlayingCard";
-import CardHistory from "./components/CardHistory";
-import VictorySummary from "./components/VictorySummary";
-import ModeSelector from "./components/ModeSelector";
-import PlayerSetup from "./components/PlayerSetup";
-import GameStats from "./components/GameStats";
-import MultiplayerBar from "./components/MultiplayerBar";
-import GameHeader from "./components/GameHeader";
-import GameActions from "./components/GameActions";
+import {
+  CardHistory,
+  GameActions,
+  GameHeader,
+  MultiplayerBar,
+  PlayerSetup,
+  PlayingCard,
+  VictorySummary,
+  ModeSelector,
+  GameStats,
+} from "./components";
 
 const App: React.FC = () => {
   const [state, dispatch] = useGameReducer();
-
-  useEffect(() => {
-    // Initialize deck on mount
-    const newDeck = shuffleDeck(createDeck());
-    // You can dispatch an action here if needed
-  }, []);
 
   const handleStartGame = () => {
     if (state.gameMode !== "training" && state.currentBet > state.balance) {

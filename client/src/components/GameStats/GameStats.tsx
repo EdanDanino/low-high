@@ -1,6 +1,6 @@
 import React from "react";
 import { DollarSign, Award, Info } from "lucide-react";
-import { GameMode } from "../types/game.types";
+import { GameMode } from "@/types/gameType";
 
 interface GameStatsProps {
   balance: number;
@@ -15,7 +15,7 @@ interface GameStatsProps {
   onBonusBetChange: (bet: number) => void;
 }
 
-const GameStats: React.FC<GameStatsProps> = ({
+export const GameStats: React.FC<GameStatsProps> = ({
   balance,
   gameMode,
   currentBet,
@@ -148,5 +148,3 @@ const GameStats: React.FC<GameStatsProps> = ({
     </div>
   );
 };
-
-export default GameStats;

@@ -1,13 +1,16 @@
 import React, { useState } from "react";
 import { Users } from "lucide-react";
-import { Player } from "../types/game.types";
+import { Player } from "@/types/gameType";
 
 interface PlayerSetupProps {
   onStart: (players: Player[]) => void;
   onCancel: () => void;
 }
 
-const PlayerSetup: React.FC<PlayerSetupProps> = ({ onStart, onCancel }) => {
+export const PlayerSetup: React.FC<PlayerSetupProps> = ({
+  onStart,
+  onCancel,
+}) => {
   const [players, setPlayers] = useState<Player[]>([]);
   const [playerName, setPlayerName] = useState<string>("");
 
@@ -119,5 +122,3 @@ const PlayerSetup: React.FC<PlayerSetupProps> = ({ onStart, onCancel }) => {
     </div>
   );
 };
-
-export default PlayerSetup;

@@ -7,7 +7,10 @@ interface GameHeaderProps {
   onChangeMode: () => void;
 }
 
-const GameHeader: React.FC<GameHeaderProps> = ({ gameMode, onChangeMode }) => {
+export const GameHeader: React.FC<GameHeaderProps> = ({
+  gameMode,
+  onChangeMode,
+}) => {
   return (
     <div className="text-center mb-8">
       <div className="flex items-center justify-center gap-3 mb-2">

@@ -1,6 +1,6 @@
+import { SUIT_COLORS } from "@/constants";
+import { CardHistoryItem } from "@/types/gameType";
 import React from "react";
-import { CardHistoryItem } from "../types/game.types";
-import { SUIT_COLORS } from "../constants";
 
 interface VictorySummaryProps {
   isOpen: boolean;
@@ -10,7 +10,7 @@ interface VictorySummaryProps {
   currentBet: number;
 }
 
-const VictorySummary: React.FC<VictorySummaryProps> = ({
+export const VictorySummary: React.FC<VictorySummaryProps> = ({
   isOpen,
   onClose,
   cardHistory,
@@ -170,5 +170,3 @@ const VictorySummary: React.FC<VictorySummaryProps> = ({
     </div>
   );
 };
-
-export default VictorySummary;

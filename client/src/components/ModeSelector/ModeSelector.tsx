@@ -1,12 +1,12 @@
 import React from "react";
 import { DollarSign, Users, Zap } from "lucide-react";
-import { GameMode } from "../types/game.types";
+import { GameMode } from "@/types/gameType";
 
 interface ModeSelectorProps {
   onSelectMode: (mode: GameMode) => void;
 }
 
-const ModeSelector: React.FC<ModeSelectorProps> = ({ onSelectMode }) => {
+export const ModeSelector: React.FC<ModeSelectorProps> = ({ onSelectMode }) => {
   return (
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
       <div className="bg-white rounded-3xl p-8 max-w-2xl w-full mx-4 shadow-2xl">
@@ -45,5 +45,3 @@ const ModeSelector: React.FC<ModeSelectorProps> = ({ onSelectMode }) => {
     </div>
   );
 };
-
-export default ModeSelector;

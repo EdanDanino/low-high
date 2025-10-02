@@ -1,6 +1,6 @@
 import React from "react";
 import { TrendingUp, TrendingDown, RefreshCw } from "lucide-react";
-import { Card, GameMode } from "../types/game.types";
+import { Card, GameMode } from "@/types/gameType";
 
 interface GameActionsProps {
   gameActive: boolean;
@@ -16,7 +16,7 @@ interface GameActionsProps {
   hint: string;
 }
 
-const GameActions: React.FC<GameActionsProps> = ({
+export const GameActions: React.FC<GameActionsProps> = ({
   gameActive,
   currentCard,
   canGuessHigh,
@@ -69,5 +69,3 @@ const GameActions: React.FC<GameActionsProps> = ({
     </div>
   );
 };
-
-export default GameActions;

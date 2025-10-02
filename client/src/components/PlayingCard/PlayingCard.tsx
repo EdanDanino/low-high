@@ -10,7 +10,7 @@ interface PlayingCardProps {
   shake?: boolean;
 }
 
-const PlayingCard: React.FC<PlayingCardProps> = ({
+export const PlayingCard: React.FC<PlayingCardProps> = ({
   card,
   isBack = false,
   label,
@@ -58,5 +58,3 @@ const PlayingCard: React.FC<PlayingCardProps> = ({
     </div>
   );
 };
-
-export default PlayingCard;

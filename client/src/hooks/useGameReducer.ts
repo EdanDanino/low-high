@@ -1,4 +1,6 @@
+import { GameAction, GameState } from "@/types/gameType";
 import { INITIAL_BALANCE, TRAINING_BALANCE } from "../constants";
+import { useReducer } from "react";
 
 const initialState: GameState = {
   gameMode: null,

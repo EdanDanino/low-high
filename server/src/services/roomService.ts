@@ -1,4 +1,4 @@
-import { Room, GameState, Player } from "../types/GameTypes";
+import { Player, Room } from "../types/GameTypes";
 import { createDeck, shuffleDeck } from "../utils/deckUtils";
 
 class RoomService {

@@ -1,12 +1,12 @@
 import React from "react";
-import { CardHistoryItem } from "../types/game.types";
-import { SUIT_COLORS } from "../constants";
+import { SUIT_COLORS } from "@/constants";
+import { CardHistoryItem } from "@/types/gameType";
 
 interface CardHistoryProps {
   history: CardHistoryItem[];
 }
 
-const CardHistory: React.FC<CardHistoryProps> = ({ history }) => {
+export const CardHistory: React.FC<CardHistoryProps> = ({ history }) => {
   if (!history || history.length <= 1) return null;
 
   return (
@@ -97,5 +97,3 @@ const CardHistory: React.FC<CardHistoryProps> = ({ history }) => {
     </div>
   );
 };
-
-export default CardHistory;
